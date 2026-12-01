@@ -1,0 +1,20 @@
+{
+  "name": "passlib",
+  "package": "passlib",
+  "version": "1.0.0",
+  "title": "مكتبة passlib — كلمات المرور للغة APL",
+  "description": "كلمات المرور. كلمات عربية للغة APL تلف حزمة passlib.",
+  "entry": "passlib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "passlib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "passlib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-passlib"
+}
